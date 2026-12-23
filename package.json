@@ -1,0 +1,13 @@
+{
+  "name": "mahogany-mart",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce starter project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

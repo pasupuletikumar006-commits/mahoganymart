@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mahogany Mart — a modern online shopping experience.">
+  <title>Mahogany Mart | Shop Everything</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">WELCOME TO MAHOGANY MART <span>•</span> Thoughtful finds. Everyday value.</div>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">M</span><span>mahogany<span class="brand-light">mart</span></span></a>
+    <form class="search" id="searchForm">
+      <select id="categorySearch" aria-label="Search category"><option value="all">All</option></select>
+      <input id="searchInput" type="search" placeholder="Search products, brands and more..." autocomplete="off">
+      <button aria-label="Search">⌕</button>
+    </form>
+    <nav class="header-actions">
+      <button class="text-action" id="accountBtn"><span class="action-icon">♙</span><span><small>Hello, sign in</small><b>Account</b></span></button>
+      <button class="text-action" id="ordersBtn"><span class="action-icon">▤</span><span><small>Track & manage</small><b>Orders</b></span></button>
+      <button class="cart-button" id="cartBtn"><span class="action-icon">♧</span><b>Cart</b><i id="cartCount">0</i></button>
+    </nav>
+  </header>
+  <nav class="category-nav" id="categoryNav">
+    <button class="menu-button" id="menuBtn">☰ &nbsp; All categories</button>
+    <a href="#products">Today's Deals</a><a href="#products">New Arrivals</a><a href="#benefits">Customer Service</a><a href="#footer">Sell with us</a>
+    <span class="nav-note">Premium picks, better prices.</span>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THE EVERYDAY EDIT · 2026</p>
+        <h1>Good things.<br><em>Better living.</em></h1>
+        <p>Discover pieces that make every day feel a little more considered — from tech essentials to home favourites.</p>
+        <a class="primary-button" href="#products">Explore the collection <span>↗</span></a>
+        <div class="hero-proof"><span>✦</span> Curated finds <span>·</span> Secure checkout <span>·</span> Easy returns</div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-stamp">THE<br><b>GOOD</b><br>FIND</div>
+        <div class="hero-caption">A little something<br>for every corner.</div>
+      </div>
+    </section>
+
+    <section class="benefit-strip" id="benefits">
+      <div><span>✧</span><p><b>Free delivery</b><small>On orders over ₹999</small></p></div>
+      <div><span>◈</span><p><b>Secure payments</b><small>Protected checkout demo</small></p></div>
+      <div><span>↺</span><p><b>Easy returns</b><small>7-day return window</small></p></div>
+      <div><span>♡</span><p><b>Made for you</b><small>Thoughtful product picks</small></p></div>
+    </section>
+
+    <section class="shop-section" id="products">
+      <div class="section-heading">
+        <div><p class="eyebrow">A FEW THINGS WE LOVE</p><h2>Shop the collection</h2><p class="muted">Explore the latest finds, picked for everyday life.</p></div>
+        <button class="view-all" id="clearFilters">Clear filters ↗</button>
+      </div>
+      <div class="shop-layout">
+        <aside class="filters">
+          <div class="filter-head"><b>Refine by</b><button id="resetFilters">Reset</button></div>
+          <div class="filter-group"><h4>Category</h4><div id="categoryFilters"></div></div>
+          <div class="filter-group"><h4>Price range</h4><label class="range-label">Up to <b id="priceValue">₹20,000</b></label><input id="priceRange" type="range" min="500" max="20000" step="500" value="20000"></div>
+          <div class="filter-group"><h4>Availability</h4><label class="check-row"><input id="inStockOnly" type="checkbox"> In stock only</label></div>
+        </aside>
+        <div class="product-area">
+          <div class="toolbar"><span id="resultCount">Loading products…</span><select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="price-low">Price: Low to high</option><option value="price-high">Price: High to low</option><option value="rating">Top rated</option><option value="newest">Newest</option></select></div>
+          <div class="product-grid" id="productGrid"></div>
+          <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>No products found</h3><p>Try another search or clear your filters.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">THE GOOD-FIND LETTER</p><h2>A little inspiration<br>in your inbox.</h2><p>New arrivals, considered picks and occasional offers.</p></div>
+      <form id="newsletterForm"><input type="email" placeholder="Your email address" required><button>Sign me up ↗</button></form>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-main">
+      <div><a class="brand footer-brand" href="#"><span class="brand-mark">M</span><span>mahogany<span class="brand-light">mart</span></span></a><p>Everyday essentials, chosen with care.</p></div>
+      <div><h4>Shop</h4><a href="#products">All products</a><a href="#products">New arrivals</a><a href="#products">Best sellers</a></div>
+      <div><h4>Help</h4><a href="#" id="footerOrders">Track an order</a><a href="#">Shipping & returns</a><a href="#">Contact us</a></div>
+      <div><h4>About</h4><a href="#">Our story</a><a href="#">Privacy policy</a><a href="#">Terms of service</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Mahogany Mart. Demo storefront.</span><span>Designed in warm neutrals · Made for good finds</span></div>
+  </footer>
+
+  <div class="overlay hidden" id="overlay"></div>
+  <aside class="drawer hidden" id="cartDrawer">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Your cart <span id="drawerCartCount">(0)</span></h3></div><button class="close-btn" data-close>×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary"><div><span>Subtotal</span><b id="cartSubtotal">₹0</b></div><small>Delivery and taxes calculated at checkout.</small><button class="primary-button full" id="checkoutBtn">Proceed to checkout ↗</button><button class="continue-button" data-close>Continue shopping</button></div>
+  </aside>
+
+  <section class="modal hidden" id="authModal">
+    <button class="close-btn modal-close" data-close>×</button><p class="eyebrow">WELCOME TO MAHOGANY MART</p><h2 id="authTitle">Sign in</h2><p class="muted" id="authIntro">Sign in to view your orders and save your details.</p>
+    <form id="authForm"><label>Name <input id="authName" placeholder="Your name"></label><label>Email address <input id="authEmail" type="email" placeholder="you@example.com" required></label><label>Password <input id="authPassword" type="password" placeholder="At least 6 characters" required minlength="6"></label><button class="primary-button full" id="authSubmit">Sign in ↗</button></form>
+    <p class="switch-auth"><span id="switchText">New here?</span> <button id="switchAuth">Create an account</button></p>
+  </section>
+
+  <section class="modal hidden" id="checkoutModal">
+    <button class="close-btn modal-close" data-close>×</button><p class="eyebrow">ALMOST YOURS</p><h2>Delivery details</h2><p class="muted">Complete this demo checkout to place an order.</p>
+    <form id="checkoutForm"><label>Full name<input name="name" required placeholder="Name for delivery"></label><label>Phone number<input name="phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number"></label><label>Delivery address<textarea name="address" required rows="3" placeholder="House, street, area"></textarea></label><label>City<input name="city" required placeholder="City"></label><label>PIN code<input name="pincode" required pattern="[0-9]{6}" placeholder="6-digit PIN code"></label><label>Payment method<select name="payment"><option value="cod">Cash on delivery</option><option value="demo">Demo online payment (no real charge)</option></select></label><div class="checkout-total"><span>Order total</span><b id="checkoutTotal">₹0</b></div><button class="primary-button full">Place order ↗</button></form>
+  </section>
+
+  <section class="modal wide-modal hidden" id="ordersModal"><button class="close-btn modal-close" data-close>×</button><p class="eyebrow">YOUR MAHOGANY MART</p><h2>Your orders</h2><div id="ordersList"></div></section>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
